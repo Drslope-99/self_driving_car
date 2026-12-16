@@ -1,4 +1,5 @@
 import Controls from "./controls";
+import Sensor from "./sensor";
 
 export default class Car {
   constructor(x, y, width, height) {
@@ -15,11 +16,13 @@ export default class Car {
     //  the turn angle of the car
     this.angle = 0;
 
+    this.sensor = new Sensor(this);
     this.controls = new Controls();
   }
 
-  update() {
+  update(roadborders) {
     this.#move();
+    this.sensor.update(roadborders);
   }
 
   #move() {
@@ -76,5 +79,6 @@ export default class Car {
     ctx.fillStyle = "#00B4D8";
     ctx.fill();
     ctx.restore();
+    this.sensor.draw(ctx);
   }
 }
