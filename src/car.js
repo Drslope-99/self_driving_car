@@ -73,6 +73,7 @@ export default class Car {
 
     ctx.beginPath();
     ctx.rect(-this.width / 2, -this.height / 2, this.width, this.height);
+    ctx.fillStyle = "#00B4D8";
     ctx.fill();
     ctx.restore();
   }

@@ -9,9 +9,11 @@
 body {
   overflow: hidden;
   text-align: center;
-  background-color: darkgray;
+  /* background-color: darkgray; */
+  background-color: #91b77c;
 }
 
 #myCanvas {
-  background-color: lightgray;
+  /* background-color: lightgray; */
+  background-color: #45484d;
 }
